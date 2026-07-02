@@ -1,0 +1,29 @@
+/* WP Quote Engine — Admin styles */
+
+.wpqe-status {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 3px;
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+}
+
+.wpqe-status.status-pending  { background: #fff8e1; color: #795548; }
+.wpqe-status.status-reviewed { background: #e3f2fd; color: #0d47a1; }
+.wpqe-status.status-accepted { background: #e8f5e9; color: #1b5e20; }
+.wpqe-status.status-rejected { background: #fce4ec; color: #880e4f; }
+
+#wpqe-add-service-form {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	max-width: 400px;
+	margin-top: 16px;
+}
+
+#wpqe-add-service-form input,
+#wpqe-add-service-form textarea {
+	width: 100%;
+}

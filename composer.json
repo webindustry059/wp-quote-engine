@@ -1,0 +1,23 @@
+{
+  "name": "muhammadayaz/wp-quote-engine",
+  "description": "A portable, extensible quote-request and pricing engine for WordPress.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "authors": [
+    {
+      "name": "Muhammad Ayaz",
+      "homepage": "https://muhammadayaz.online"
+    }
+  ],
+  "require": {
+    "php": ">=8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "WPQuoteEngine\\": "includes/"
+    }
+  },
+  "config": {
+    "optimize-autoloader": true
+  }
+}
